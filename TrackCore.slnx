@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="src/TrackCore.Core/TrackCore.Core.csproj" />
+  <Project Path="src/TrackCore.Models/TrackCore.Models.csproj" />
   <Project Path="src/TrackCore.Web/TrackCore.Web.csproj" />
 </Solution>
