@@ -6,4 +6,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Umbraco.Cms.Core" Version="17.5.3" />
+    <PackageReference Include="Umbraco.Cms.Web.Common" Version="17.5.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TrackCore.Application\TrackCore.Application.csproj" />
+  </ItemGroup>
+
 </Project>
