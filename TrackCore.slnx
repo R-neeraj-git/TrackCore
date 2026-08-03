@@ -1,5 +1,6 @@
 <Solution>
-  <Project Path="src/TrackCore.Core/TrackCore.Core.csproj" />
-  <Project Path="src/TrackCore.Models/TrackCore.Models.csproj" />
+  <Project Path="src/TrackCore.Application/TrackCore.Application.csproj" Id="9544438d-d22f-43c1-88ee-0581825523cd" />
+  <Project Path="src/TrackCore.Domain/TrackCore.Domain.csproj" Id="031ebd46-6520-4ec9-9428-d8bed2b4dbca" />
+  <Project Path="src/TrackCore.Infrastructure/TrackCore.Infrastructure.csproj" Id="dc26ba04-5c3d-4bb0-835c-ef5be67d3576" />
   <Project Path="src/TrackCore.Web/TrackCore.Web.csproj" />
 </Solution>
