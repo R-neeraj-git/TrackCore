@@ -9,5 +9,6 @@ namespace TrackCore.Application.Interfaces
     {
         Task<AuthResultDto> RegisterMemberAsync(SignUpDto signUpDto);
         Task<AuthResultDto> LoginMemberAsync(LoginDto loginDto);
+        Task LogoutMemberAsync();
     }
 }

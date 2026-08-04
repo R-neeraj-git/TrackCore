@@ -58,5 +58,20 @@ namespace TrackCore.Web.Controllers.API
                 throw;
             }
         }
+
+        [HttpPost("logout")]
+        public async Task<IActionResult> LogoutAsync()
+        {
+            try
+            {
+                await _appMemberService.LogoutMemberAsync();
+                return Ok();
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError($"[AuthController] Error in LogoutAsync {ex.Message}", ex);
+                throw;
+            }
+        }
     }
 }
