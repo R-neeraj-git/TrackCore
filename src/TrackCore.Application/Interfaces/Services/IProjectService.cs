@@ -11,6 +11,6 @@ namespace TrackCore.Application.Interfaces.Services
         Task<ProjectDto?> GetProjectByGuidAsync(Guid projectGuid);
         Task<IEnumerable<ProjectDto>> GetAllProjectsAsync();
         Task<ProjectDto> UpdateProjectAsync(Guid projectGuid, ProjectDto updateProjectDto);
-        Task DeleteAsync(Guid projectGuid);
+        Task DeleteProjectAsync(Guid projectGuid);
     }
 }

@@ -11,6 +11,6 @@ namespace TrackCore.Application.Interfaces.Repositories
         Task<ProjectEntity?> GetProjectByGuidAsync(Guid projectGuid);
         Task<IEnumerable<ProjectEntity>> GetAllProjectsAsync();
         Task<ProjectEntity> UpdateProjectAsync(ProjectEntity project);
-        Task DeleteAsync(ProjectEntity project);
+        Task DeleteProjectAsync(ProjectEntity project);
     }
 }

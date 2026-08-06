@@ -18,8 +18,4 @@
     <ProjectReference Include="..\TrackCore.Application\TrackCore.Application.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Services\" />
-  </ItemGroup>
-
 </Project>
