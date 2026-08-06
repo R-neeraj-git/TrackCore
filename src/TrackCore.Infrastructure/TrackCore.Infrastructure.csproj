@@ -7,12 +7,19 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.6" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.6" />
     <PackageReference Include="Umbraco.Cms.Core" Version="17.5.3" />
+    <PackageReference Include="Umbraco.Cms.Persistence.EFCore" Version="17.5.3" />
     <PackageReference Include="Umbraco.Cms.Web.Common" Version="17.5.3" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\TrackCore.Application\TrackCore.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Services\" />
   </ItemGroup>
 
 </Project>

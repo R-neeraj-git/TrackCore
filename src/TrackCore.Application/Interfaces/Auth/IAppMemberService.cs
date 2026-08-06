@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using TrackCore.Application.DTO.Auth;
 
-namespace TrackCore.Application.Interfaces
+namespace TrackCore.Application.Interfaces.Auth
 {
     public interface IAppMemberService
     {

@@ -4,7 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 using TrackCore.Application.DTO.Auth;
-using TrackCore.Application.Interfaces;
+using TrackCore.Application.Interfaces.Auth;
 using Umbraco.Cms.Core.Models;
 using Umbraco.Cms.Core.Security;
 using Umbraco.Cms.Core.Services;

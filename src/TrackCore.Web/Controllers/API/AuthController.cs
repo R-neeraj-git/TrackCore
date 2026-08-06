@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using TrackCore.Application.DTO.Auth;
-using TrackCore.Application.Interfaces;
+using TrackCore.Application.Interfaces.Auth;
 
 namespace TrackCore.Web.Controllers.API
 {
